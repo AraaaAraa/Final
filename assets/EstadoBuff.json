@@ -1,0 +1,12 @@
+{
+  "daniel": {
+    "objeto_excepcional": "espada"
+  },
+  "Ara": {
+    "vidas_extra": 0
+  },
+  "ARa": {
+    "vidas_extra": 1,
+    "objeto_excepcional": "raciones"
+  }
+}
